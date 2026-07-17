@@ -9,6 +9,9 @@ const restartBtn = document.getElementById("restart");
 const winOverlay = document.getElementById("winOverlay");
 const winSummary = document.getElementById("winSummary");
 const playAgainBtn = document.getElementById("playAgain");
+const howToPlayBtn = document.getElementById("howToPlayBtn");
+const howToPlayOverlay = document.getElementById("howToPlayOverlay");
+const closeHowToPlayBtn = document.getElementById("closeHowToPlay");
 
 let flippedCards = [];
 let matchedCount = 0;
@@ -128,5 +131,13 @@ function finishGame() {
 restartBtn.addEventListener("click", buildBoard);
 playAgainBtn.addEventListener("click", buildBoard);
 difficultySelect.addEventListener("change", buildBoard);
+
+howToPlayBtn.addEventListener("click", () => howToPlayOverlay.classList.add("visible"));
+closeHowToPlayBtn.addEventListener("click", () => howToPlayOverlay.classList.remove("visible"));
+howToPlayOverlay.addEventListener("click", (event) => {
+  if (event.target === howToPlayOverlay) {
+    howToPlayOverlay.classList.remove("visible");
+  }
+});
 
 buildBoard();

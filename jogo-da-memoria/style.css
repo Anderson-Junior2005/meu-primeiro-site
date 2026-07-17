@@ -160,7 +160,7 @@ select {
   color: var(--text);
 }
 
-.win-overlay {
+.overlay {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.6);
@@ -170,11 +170,11 @@ select {
   padding: 20px;
 }
 
-.win-overlay.visible {
+.overlay.visible {
   display: flex;
 }
 
-.win-card {
+.modal-card {
   background: #1e1b4b;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 16px;
@@ -184,8 +184,15 @@ select {
   box-shadow: 0 10px 40px var(--shadow);
 }
 
-.win-card h2 {
+.modal-card h2 {
   margin-top: 0;
+}
+
+.how-to-play-list {
+  text-align: left;
+  padding-left: 20px;
+  margin: 0 0 20px;
+  line-height: 1.6;
 }
 
 @media (max-width: 480px) {

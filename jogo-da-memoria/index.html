@@ -40,14 +40,28 @@
         </select>
       </label>
       <button id="restart">🔄 Reiniciar</button>
+      <button id="howToPlayBtn">❓ Como jogar</button>
     </div>
   </div>
 
-  <div class="win-overlay" id="winOverlay">
-    <div class="win-card">
+  <div class="overlay" id="winOverlay">
+    <div class="modal-card">
       <h2>🎉 Você venceu!</h2>
       <p id="winSummary"></p>
       <button id="playAgain">Jogar novamente</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="howToPlayOverlay">
+    <div class="modal-card">
+      <h2>🧠 Como jogar</h2>
+      <ol class="how-to-play-list">
+        <li>Clique nas cartas para virá-las e revelar o símbolo.</li>
+        <li>Encontre os dois cartas com o mesmo símbolo para formar um par.</li>
+        <li>Combine todos os pares no menor número de tentativas e no menor tempo possível.</li>
+        <li>Use o seletor de dificuldade para trocar entre 4x4 (fácil) e 6x6 (difícil).</li>
+      </ol>
+      <button id="closeHowToPlay">Entendi</button>
     </div>
   </div>
 
