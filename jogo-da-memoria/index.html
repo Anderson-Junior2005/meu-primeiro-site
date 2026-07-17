@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogo da Memória</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>🧠 Jogo da Memória</h1>
+      <p class="subtitle">Encontre todos os pares!</p>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">Tentativas</span>
+        <span class="stat-value" id="moves">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Tempo</span>
+        <span class="stat-value" id="timer">00:00</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Pares</span>
+        <span class="stat-value"><span id="matches">0</span>/8</span>
+      </div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="controls">
+      <label class="difficulty">
+        Dificuldade:
+        <select id="difficulty">
+          <option value="8">Fácil (4x4)</option>
+          <option value="18">Difícil (6x6)</option>
+        </select>
+      </label>
+      <button id="restart">🔄 Reiniciar</button>
+    </div>
+  </div>
+
+  <div class="win-overlay" id="winOverlay">
+    <div class="win-card">
+      <h2>🎉 Você venceu!</h2>
+      <p id="winSummary"></p>
+      <button id="playAgain">Jogar novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
